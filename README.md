@@ -1,6 +1,6 @@
 # anonymize [![Go Reference](https://pkg.go.dev/badge/github.com/emmanuelay/anonymize.svg)](https://pkg.go.dev/github.com/emmanuelay/anonymize) [![Codacy Badge](https://app.codacy.com/project/badge/Grade/9d3422b218ee49e49ffe359b88ea2a5f)](https://www.codacy.com/gh/emmanuelay/anonymize/dashboard?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=emmanuelay/anonymize&amp;utm_campaign=Badge_Grade) [![Codacy Badge](https://app.codacy.com/project/badge/Coverage/9d3422b218ee49e49ffe359b88ea2a5f)](https://www.codacy.com/gh/emmanuelay/anonymize/dashboard?utm_source=github.com&utm_medium=referral&utm_content=emmanuelay/anonymize&utm_campaign=Badge_Coverage)
 
-Small and simple package for anonymizing names, e-mails and domains
+Small and simple package for anonymizing names, e-mails, domains and phone numbers
 
 ## Installation
 
@@ -30,6 +30,10 @@ func main() {
   domain := "www.john-doe.com"
   anonymousDomain := anonymize.Domain(domain)
   fmt.Println(domain, ":", anonymousDomain)
+
+  phone := "+33 6 12 34 56 78"
+  anonymousPhone := anonymize.Phone(phone)
+  fmt.Println(phone, ":", anonymousPhone)
 }
 ```
 
@@ -39,6 +43,7 @@ func main() {
 John Doe : J*** D**
 john.doe@gmail.com : j***.d**@g****.com
 www.john-doe.com : www.j***-d**.com
++33 6 12 34 56 78 : +** * ** ** ** 78
 ```
 
 ### Using a custom rune
