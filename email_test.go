@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/emmanuelay/anonymize"
+	"github.com/urbancampus/anonymize"
 )
 
 func TestAnonymizeEmail(t *testing.T) {
