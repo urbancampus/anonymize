@@ -8,6 +8,9 @@ const phoneVisibleDigits = 2
 // Phone anonymizes a phone number. It hides each digit except the last two, and each letter. It keeps the other
 // characters, such as '+', spaces, dots, dashes, and parentheses. When the input has two digits or less, it hides
 // all of them.
+//
+// The last two digits are the last two digits of the whole input. When the input has an extension, they include
+// the digits of the extension: "+33 6 12 34 56 78 ext 9" gives "+** * ** ** ** *8 *** 9".
 func Phone(input string) string {
 	return processPhone(input, '*')
 }
